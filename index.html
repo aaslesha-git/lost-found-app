@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Lost & Found Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Lost & Found Portal</h1>
+    <button onclick="toggleDarkMode()">🌙</button>
+</header>
+
+<div class="controls">
+
+    <input type="text" id="search" placeholder="Search item..." onkeyup="searchItem()">
+
+    <select id="filter" onchange="filterItems()">
+        <option value="all">All</option>
+        <option value="Lost">Lost</option>
+        <option value="Found">Found</option>
+    </select>
+
+</div>
+
+<div class="form">
+
+    <input type="text" id="title" placeholder="Item name">
+
+    <input type="text" id="location" placeholder="Location">
+
+    <select id="type">
+        <option value="Lost">Lost</option>
+        <option value="Found">Found</option>
+    </select>
+
+    <input type="file" id="image">
+
+    <button onclick="addItem()">Add Item</button>
+
+</div>
+
+<h2>Items</h2>
+
+<div id="itemsContainer" class="items"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
